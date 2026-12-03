@@ -1,0 +1,8 @@
+[
+  { "key": "p1", "firstName": "Anna", "lastName": "de Voorbeeld", "jobTitle": "Directeur", "email": "anna@groothandel.example.nl", "company": "c1" },
+  { "key": "p2", "firstName": "Bram", "lastName": "Testman", "jobTitle": "Operationeel manager", "email": "bram@fictiefmetaal.example.nl", "company": "c2" },
+  { "key": "p3", "firstName": "Carla", "lastName": "Proef", "jobTitle": "Inkoper", "email": "carla@verpakkingen.example.nl", "company": "c3" },
+  { "key": "p4", "firstName": "Dirk", "lastName": "Model", "jobTitle": "Eigenaar", "email": "dirk@letterbak.example.nl", "company": "c4" },
+  { "key": "p5", "firstName": "Eva", "lastName": "Fictief", "jobTitle": "Projectleider", "email": "eva@installatie.example.nl", "company": "c5" },
+  { "key": "p6", "firstName": "Frank", "lastName": "Demo", "jobTitle": "CTO", "email": "frank@modelsoftware.example.com", "company": "c6" }
+]

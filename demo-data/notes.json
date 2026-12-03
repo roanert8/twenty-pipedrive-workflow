@@ -1,0 +1,22 @@
+[
+  {
+    "title": "Briefing Demo Verpakkingen BV",
+    "deal": "d3",
+    "markdown": "## Bedrijfsprofiel\n\n- Wat het bedrijf doet: Produceert kartonnen verpakkingen voor de levensmiddelenindustrie. ([bron](https://verpakkingen.example.nl/over-ons))\n\n## Recente ontwikkelingen\n\n- 1 okt 2026: Tweede productielijn in gebruik genomen. ([bron](https://verpakkingen.example.nl/nieuws))\n\n## Beslissers\n\n- Inkoper: Carla Proef.\n\n## Haakjes en openingszin\n\n- Groei door de tweede productielijn.\n- Openingszin: Hoe houdt u de offertes bij nu het volume groeit?\n\n## Bronnen en wat niet is gevonden\n\n- eigen site: [B1](https://verpakkingen.example.nl/)\n- Niet gevonden: Omzet\n\nAutomatisch samengesteld; controleer vóór gebruik."
+  },
+  {
+    "title": "Briefing Voorbeeld Kunststof BV",
+    "lead": "kunststof.example.nl",
+    "markdown": "## Bedrijfsprofiel\n\n- Wat het bedrijf doet: Spuitgiet technische kunststof onderdelen. ([bron](https://kunststof.example.nl/))\n\n## Haakjes en openingszin\n\n- Openingszin: Hoe plant u nu de inzet van de spuitgietmachines?\n\nAutomatisch samengesteld; controleer vóór gebruik."
+  },
+  {
+    "title": "Gespreksverslag kennismaking",
+    "deal": "d2",
+    "markdown": "Bram wil de planning koppelen aan het ERP. Budget wordt in Q1 vrijgemaakt. Volgende stap: demo."
+  },
+  {
+    "title": "Afspraken kick-off",
+    "project": "pr1",
+    "markdown": "- Werkbonnen digitaal vanaf de bus\n- Oplevering in twee fases\n- Wekelijks kort overleg op dinsdag"
+  }
+]

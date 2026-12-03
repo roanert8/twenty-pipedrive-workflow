@@ -1,0 +1,9 @@
+[
+  { "title": "Kennismakingsgesprek inplannen", "activiteitType": "BELLEN", "dueInDays": 0, "deal": "d1" },
+  { "title": "Demo planningskoppeling geven", "activiteitType": "MEETING", "dueInDays": 2, "deal": "d2" },
+  { "title": "Offerte nabellen", "activiteitType": "BELLEN", "dueInDays": -2, "deal": "d4" },
+  { "title": "Samenvatting gesprek mailen", "activiteitType": "EMAIL", "dueInDays": 1, "deal": "d3" },
+  { "title": "Werkbon-template opleveren", "activiteitType": "TAAK", "dueInDays": 5, "project": "pr1" },
+  { "title": "Testaccounts aanmaken", "activiteitType": "TAAK", "dueInDays": -1, "project": "pr2" },
+  { "title": "Eindpresentatie voorbereiden", "activiteitType": "TAAK", "dueInDays": 3, "project": "pr3", "status": "DONE" }
+]

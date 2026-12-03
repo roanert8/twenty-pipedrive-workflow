@@ -1,0 +1,11 @@
+naam_voornaam,naam_achternaam,functie,bedrijfsnaam,bedrijfsdomein,email,plaats,sector,bedrijfsgrootte,verrijkingsstatus,leadstatus,nietBenaderen
+Gijs,Voorbeeldsma,Directeur,Voorbeeld Kunststof BV,kunststof.example.nl,gijs@kunststof.example.nl,Enschede,KUNSTSTOF,M_11_25,VERRIJKT,OPEN,false
+Hanna,Testers,Commercieel directeur,Demo Machinebouw BV,machinebouw.example.nl,hanna@machinebouw.example.nl,Hengelo,MACHINEBOUW,M_26_50,VERRIJKT,OPEN,false
+Ivo,Proefmans,Eigenaar,Fictieve Bakkerij Korrel,korrel.example.nl,ivo@korrel.example.nl,Deventer,VOEDING,M_3_10,NIEUW,OPEN,false
+Jet,Modelaar,Bedrijfsleider,Voorbeeld Bouwmaterialen BV,bouwmaterialen.example.nl,jet@bouwmaterialen.example.nl,Amersfoort,BOUWMATERIALEN,M_50_PLUS,BEZIG,OPEN,false
+Koen,Demostra,Operationeel manager,Testservice Techniek BV,testservice.example.nl,koen@testservice.example.nl,Breda,TECHNISCHE_DIENSTVERLENING,M_11_25,NIETS_GEVONDEN,OPEN,false
+Lisa,Fictiefstra,Directeur-eigenaar,Demo Metaalwerk BV,metaalwerk.example.nl,lisa@metaalwerk.example.nl,Tilburg,METAALBEWERKING,M_26_50,VERRIJKT,OPEN,false
+Milan,Voorbeeldhuis,Inkoper,Proef Verpakkingsindustrie BV,verpakkingsindustrie.example.nl,milan@verpakkingsindustrie.example.nl,Venlo,VERPAKKINGEN,M_50_PLUS,NIEUW,OPEN,false
+Noor,Testhof,Marketingmanager,Modeldruk BV,modeldruk.example.nl,noor@modeldruk.example.nl,Leiden,DRUKKERIJ,M_11_25,VERRIJKT,AFGEKEURD,false
+Otto,Demoveld,Algemeen directeur,Voorbeeld Software Studio,softwarestudio.example.com,otto@softwarestudio.example.com,Rotterdam,SOFTWARE,M_3_10,VERRIJKT,OPEN,true
+Petra,Proefkamp,Hoofd installatie,Fictief Klimaat BV,klimaat.example.nl,petra@klimaat.example.nl,Groningen,INSTALLATIE,M_26_50,VERRIJKT,OPEN,false

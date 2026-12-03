@@ -1,0 +1,5 @@
+[
+  { "key": "pr1", "name": "Proefbouw Installatie - werkbonnen", "deal": "d5", "company": "c5", "status": "IN_UITVOERING", "gezondheid": "OP_KOERS", "streefdatumInDays": 30, "volgendeStap": "Testsessie werkbon-app plannen" },
+  { "key": "pr2", "name": "Modelsoftware - onboarding", "company": "c6", "status": "INTAKE", "gezondheid": "RISICO", "streefdatumInDays": 14, "volgendeStap": "Toegang tot testomgeving regelen" },
+  { "key": "pr3", "name": "Fictief Metaal - pilot rapportage", "company": "c2", "status": "OPLEVERING", "gezondheid": "UIT_KOERS", "streefdatumInDays": -3, "volgendeStap": "Openstaande punten met klant doornemen" }
+]

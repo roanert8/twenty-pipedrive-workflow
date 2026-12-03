@@ -1,0 +1,8 @@
+[
+  { "key": "d1", "name": "Voorbeeld Groothandel - orderportaal", "stage": "NEW", "amount": 8500, "company": "c1", "person": "p1", "uitkomst": "OPEN" },
+  { "key": "d2", "name": "Fictief Metaal - planningskoppeling", "stage": "SCREENING", "amount": 12000, "company": "c2", "person": "p2", "uitkomst": "OPEN" },
+  { "key": "d3", "name": "Demo Verpakkingen - offerteflow", "stage": "MEETING", "amount": 15000, "company": "c3", "person": "p3", "uitkomst": "OPEN" },
+  { "key": "d4", "name": "Letterbak - CRM-inrichting", "stage": "PROPOSAL", "amount": 6000, "company": "c4", "person": "p4", "uitkomst": "OPEN" },
+  { "key": "d5", "name": "Proefbouw Installatie - werkbonnen", "stage": "CUSTOMER", "amount": 18500, "company": "c5", "person": "p5", "uitkomst": "GEWONNEN" },
+  { "key": "d6", "name": "Modelsoftware - leadrouting", "stage": "PROPOSAL", "amount": 9000, "company": "c6", "person": "p6", "uitkomst": "VERLOREN", "verliesreden": "TE_DUUR" }
+]

@@ -1,0 +1,8 @@
+[
+  { "key": "c1", "name": "Voorbeeld Groothandel BV", "domain": "groothandel.example.nl", "city": "Utrecht", "employees": 40, "algemeenEmail": "info@groothandel.example.nl" },
+  { "key": "c2", "name": "Fictief Metaal BV", "domain": "fictiefmetaal.example.nl", "city": "Eindhoven", "employees": 22, "algemeenEmail": "info@fictiefmetaal.example.nl" },
+  { "key": "c3", "name": "Demo Verpakkingen BV", "domain": "verpakkingen.example.nl", "city": "Zwolle", "employees": 65, "algemeenEmail": "info@verpakkingen.example.nl" },
+  { "key": "c4", "name": "Testdrukkerij De Letterbak", "domain": "letterbak.example.nl", "city": "Haarlem", "employees": 12, "algemeenEmail": "info@letterbak.example.nl" },
+  { "key": "c5", "name": "Proefbouw Installatie BV", "domain": "installatie.example.nl", "city": "Apeldoorn", "employees": 30, "algemeenEmail": "info@installatie.example.nl" },
+  { "key": "c6", "name": "Modelsoftware BV", "domain": "modelsoftware.example.com", "city": "Amsterdam", "employees": 18, "algemeenEmail": "hello@modelsoftware.example.com" }
+]
